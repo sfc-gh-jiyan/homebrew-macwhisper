@@ -10,8 +10,8 @@
 class MacwhisperMlx < Formula
   desc "macOS menu bar real-time speech transcription powered by MLX Whisper"
   homepage "https://github.com/sfc-gh-jiyan/MacWhisper"
-  url "https://github.com/sfc-gh-jiyan/MacWhisper/releases/download/v0.5.2/MacWhisper-0.5.2.tar.gz"
-  sha256 "f5f8d1e456a87d4f1367f1941b2b307be8e8d2d307c6486fb8ebad7c56ef249d"
+  url "https://github.com/sfc-gh-jiyan/MacWhisper/releases/download/v0.6.0/MacWhisper-0.6.0.tar.gz"
+  sha256 "8b459d0a5ff0b133ddf47522d9e51737e8944092f75d5f3584189e2f9c28abf0"
   license "MIT"
 
   depends_on :macos
